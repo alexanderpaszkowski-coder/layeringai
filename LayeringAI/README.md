@@ -4,6 +4,19 @@ A native iOS app for finding fragrance layering combinations. Scan what you
 own, or a bottle at a store, and get a short, honest suggestion for what to
 layer with it, backed by an on-device compatibility engine.
 
+## Two ways to run this app
+
+- **Native SwiftUI app** (`LayeringAI/`, `Core/`): the full native build,
+  requires Xcode and a Mac (or an iOS device) to run.
+- **Expo app** (`expo-app/`): a React Native port of the same app, design,
+  and layering logic, made to be opened instantly in **Expo Go** on a real
+  iPhone with no Mac, Xcode, or Apple Developer account needed. See
+  [`expo-app/README.md`](expo-app/README.md) for how to run it.
+
+Both share the same design language, the same curated fragrance dataset,
+and the same layering compatibility engine (the Expo app has its own
+TypeScript port of it, tested with Vitest instead of `swift test`).
+
 ## What is here
 
 - **`LayeringAI/`**: the SwiftUI app (iOS 17+, SwiftData for local storage).
@@ -12,6 +25,8 @@ layer with it, backed by an on-device compatibility engine.
   matcher used by the scan flow. It has its own unit tests and builds
   independently of UIKit/SwiftUI, so it can be developed and tested even
   outside Xcode.
+- **`expo-app/`**: the Expo/React Native port, runnable in Expo Go. See its
+  own README for setup and the differences in how its scan flow works.
 - **`Scripts/generate_xcodeproj.py`**: regenerates
   `LayeringAI.xcodeproj/project.pbxproj` from a simple file list. Re-run this
   after adding or removing Swift files under `LayeringAI/`.
