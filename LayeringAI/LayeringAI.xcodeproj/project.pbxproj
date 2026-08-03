@@ -1,0 +1,449 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00000000000000000000001C /* LayeringAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* LayeringAIApp.swift */; };
+		00000000000000000000001D /* OwnedFragrance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* OwnedFragrance.swift */; };
+		00000000000000000000001E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* Theme.swift */; };
+		00000000000000000000001F /* RoundedCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000C /* RoundedCard.swift */; };
+		000000000000000000000020 /* PillBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000D /* PillBadge.swift */; };
+		000000000000000000000021 /* CompatibilityBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000E /* CompatibilityBar.swift */; };
+		000000000000000000000022 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000010 /* RootTabView.swift */; };
+		000000000000000000000023 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000011 /* OnboardingView.swift */; };
+		000000000000000000000024 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000012 /* HomeView.swift */; };
+		000000000000000000000025 /* CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000013 /* CollectionView.swift */; };
+		000000000000000000000026 /* AddFragranceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000014 /* AddFragranceView.swift */; };
+		000000000000000000000027 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* CameraPreviewView.swift */; };
+		000000000000000000000028 /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* CameraService.swift */; };
+		000000000000000000000029 /* ScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000017 /* ScanView.swift */; };
+		00000000000000000000002A /* ScanResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000018 /* ScanResultView.swift */; };
+		00000000000000000000002B /* FragranceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* FragranceDetailView.swift */; };
+		00000000000000000000002C /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001A /* DiscoverView.swift */; };
+		00000000000000000000002D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001B /* SettingsView.swift */; };
+		00000000000000000000002F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002E /* Assets.xcassets */; };
+		00000000000000000000003E /* LayeringCore in Frameworks */ = {isa = PBXBuildFile; productRef = 00000000000000000000003D /* LayeringCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000007 /* LayeringAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayeringAIApp.swift; sourceTree = "<group>"; };
+		000000000000000000000009 /* OwnedFragrance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OwnedFragrance.swift; sourceTree = "<group>"; };
+		00000000000000000000000B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		00000000000000000000000C /* RoundedCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundedCard.swift; sourceTree = "<group>"; };
+		00000000000000000000000D /* PillBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PillBadge.swift; sourceTree = "<group>"; };
+		00000000000000000000000E /* CompatibilityBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompatibilityBar.swift; sourceTree = "<group>"; };
+		000000000000000000000010 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		000000000000000000000011 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		000000000000000000000012 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		000000000000000000000013 /* CollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionView.swift; sourceTree = "<group>"; };
+		000000000000000000000014 /* AddFragranceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFragranceView.swift; sourceTree = "<group>"; };
+		000000000000000000000015 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		000000000000000000000016 /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		000000000000000000000017 /* ScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanView.swift; sourceTree = "<group>"; };
+		000000000000000000000018 /* ScanResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanResultView.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* FragranceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FragranceDetailView.swift; sourceTree = "<group>"; };
+		00000000000000000000001A /* DiscoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverView.swift; sourceTree = "<group>"; };
+		00000000000000000000001B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		00000000000000000000002E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000030 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000031 /* LayeringAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LayeringAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000035 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000003E /* LayeringCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000004 /* LayeringAI */,
+				000000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* LayeringAI */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* App */,
+				000000000000000000000008 /* Models */,
+				00000000000000000000000A /* Components */,
+				00000000000000000000000F /* Views */,
+				000000000000000000000005 /* Resources */,
+			);
+			path = LayeringAI;
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000007 /* LayeringAIApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000008 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000009 /* OwnedFragrance.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000B /* Theme.swift */,
+				00000000000000000000000C /* RoundedCard.swift */,
+				00000000000000000000000D /* PillBadge.swift */,
+				00000000000000000000000E /* CompatibilityBar.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* RootTabView.swift */,
+				000000000000000000000011 /* OnboardingView.swift */,
+				000000000000000000000012 /* HomeView.swift */,
+				000000000000000000000013 /* CollectionView.swift */,
+				000000000000000000000014 /* AddFragranceView.swift */,
+				000000000000000000000015 /* CameraPreviewView.swift */,
+				000000000000000000000016 /* CameraService.swift */,
+				000000000000000000000017 /* ScanView.swift */,
+				000000000000000000000018 /* ScanResultView.swift */,
+				000000000000000000000019 /* FragranceDetailView.swift */,
+				00000000000000000000001A /* DiscoverView.swift */,
+				00000000000000000000001B /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000002E /* Assets.xcassets */,
+				000000000000000000000030 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000031 /* LayeringAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000032 /* LayeringAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000039 /* Build configuration list for PBXNativeTarget "LayeringAI" */;
+			buildPhases = (
+				000000000000000000000033 /* Sources */,
+				000000000000000000000035 /* Frameworks */,
+				000000000000000000000034 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LayeringAI;
+			packageProductDependencies = (
+				00000000000000000000003D /* LayeringCore */,
+			);
+			productName = LayeringAI;
+			productReference = 000000000000000000000031 /* LayeringAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+			};
+			buildConfigurationList = 000000000000000000000036 /* Build configuration list for PBXProject "LayeringAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			packageReferences = (
+				00000000000000000000003C /* XCLocalSwiftPackageReference "Core" */,
+			);
+			productRefGroup = 000000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000032 /* LayeringAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000034 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000002F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000033 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001C /* LayeringAIApp.swift in Sources */,
+				00000000000000000000001D /* OwnedFragrance.swift in Sources */,
+				00000000000000000000001E /* Theme.swift in Sources */,
+				00000000000000000000001F /* RoundedCard.swift in Sources */,
+				000000000000000000000020 /* PillBadge.swift in Sources */,
+				000000000000000000000021 /* CompatibilityBar.swift in Sources */,
+				000000000000000000000022 /* RootTabView.swift in Sources */,
+				000000000000000000000023 /* OnboardingView.swift in Sources */,
+				000000000000000000000024 /* HomeView.swift in Sources */,
+				000000000000000000000025 /* CollectionView.swift in Sources */,
+				000000000000000000000026 /* AddFragranceView.swift in Sources */,
+				000000000000000000000027 /* CameraPreviewView.swift in Sources */,
+				000000000000000000000028 /* CameraService.swift in Sources */,
+				000000000000000000000029 /* ScanView.swift in Sources */,
+				00000000000000000000002A /* ScanResultView.swift in Sources */,
+				00000000000000000000002B /* FragranceDetailView.swift in Sources */,
+				00000000000000000000002C /* DiscoverView.swift in Sources */,
+				00000000000000000000002D /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000037 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Debug;
+		};
+		000000000000000000000038 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		00000000000000000000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LayeringAI/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.layeringai.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		00000000000000000000003B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LayeringAI/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.layeringai.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000036 /* Build configuration list for PBXProject "LayeringAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000037 /* Debug */,
+				000000000000000000000038 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000039 /* Build configuration list for PBXNativeTarget "LayeringAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000003A /* Debug */,
+				00000000000000000000003B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		00000000000000000000003C /* XCLocalSwiftPackageReference "Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		00000000000000000000003D /* LayeringCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LayeringCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
