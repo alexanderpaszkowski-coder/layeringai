@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { allFragrances, fragranceById } from "../database";
+import { allFragrances, fragranceById } from "../catalog/fragranceRepository";
 import { familyScore, layeringSuggestions, scorePair } from "../layeringEngine";
 import { FRAGRANCE_FAMILIES } from "../types";
 import type { Fragrance } from "../types";
@@ -101,8 +101,8 @@ describe("layeringEngine", () => {
 });
 
 describe("database", () => {
-  it("loads all 90 curated fragrances with unique ids", () => {
-    expect(allFragrances.length).toBe(90);
+  it("loads all 92 catalog fragrances (90 legacy + 2 Sauvage variants) with unique ids", () => {
+    expect(allFragrances.length).toBe(92);
     const ids = new Set(allFragrances.map((fragrance) => fragrance.id));
     expect(ids.size).toBe(allFragrances.length);
   });
