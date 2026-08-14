@@ -1,0 +1,6462 @@
+[
+  {
+    "id": "giorgio-armani-acqua-di-gio",
+    "brand": "Giorgio Armani",
+    "name": "Acqua di Gio",
+    "displayName": "Acqua di Gio",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "citrus"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "neroli",
+        "noteId": "neroli"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "sea notes",
+        "noteId": "sea-notes"
+      },
+      {
+        "raw": "rosemary",
+        "noteId": "rosemary"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "cedarwood",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, lemon, neroli; heart: jasmine, sea notes, rosemary; base: musk, cedarwood, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dolce-and-gabbana-light-blue",
+    "brand": "Dolce & Gabbana",
+    "name": "Light Blue",
+    "displayName": "Light Blue",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "citrus"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "sicilian lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "apple",
+        "noteId": "apple"
+      },
+      {
+        "raw": "bluebell",
+        "noteId": "bluebell"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "bamboo",
+        "noteId": "bamboo"
+      },
+      {
+        "raw": "white rose",
+        "noteId": "white-rose"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: sicilian lemon, apple, bluebell; heart: jasmine, bamboo, white rose; base: cedar, musk, amber",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dior-eau-sauvage",
+    "brand": "Dior",
+    "name": "Eau Sauvage",
+    "displayName": "Eau Sauvage",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "citrus"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "basil",
+        "noteId": "basil"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "rosemary",
+        "noteId": "rosemary"
+      },
+      {
+        "raw": "hedione",
+        "noteId": "hedione"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "oakmoss",
+        "noteId": "oakmoss"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: lemon, bergamot, basil; heart: jasmine, rosemary, hedione; base: oakmoss, vetiver, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "calvin-klein-ck-one",
+    "brand": "Calvin Klein",
+    "name": "CK One",
+    "displayName": "CK One",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "citrus"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      },
+      {
+        "raw": "pineapple",
+        "noteId": "pineapple"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "violet",
+        "noteId": "violet"
+      },
+      {
+        "raw": "nutmeg",
+        "noteId": "nutmeg"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, cardamom, pineapple; heart: jasmine, violet, nutmeg; base: musk, amber, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-allure-homme-sport",
+    "brand": "Chanel",
+    "name": "Allure Homme Sport",
+    "displayName": "Allure Homme Sport",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "citrus"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "orange",
+        "noteId": "orange"
+      },
+      {
+        "raw": "mandarin",
+        "noteId": "mandarin"
+      },
+      {
+        "raw": "mint",
+        "noteId": "mint"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "neroli",
+        "noteId": "neroli"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "pepper",
+        "noteId": "black-pepper"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: orange, mandarin, mint; heart: neroli, cedar, pepper; base: musk, vanilla, tonka bean",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "acqua-di-parma-colonia",
+    "brand": "Acqua di Parma",
+    "name": "Colonia",
+    "displayName": "Colonia",
+    "concentration": "eauDeCologne",
+    "releaseYear": 1916,
+    "genderMarketing": "unisex",
+    "family": [
+      "citrus",
+      "aromatic",
+      "woody"
+    ],
+    "accords": [
+      "citrus",
+      "aromatic",
+      "woody"
+    ],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "Lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "Sweet orange",
+        "noteId": "orange"
+      },
+      {
+        "raw": "Calabrian bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "Lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "Rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "Verbena",
+        "noteId": "verbena"
+      },
+      {
+        "raw": "Rosemary",
+        "noteId": "rosemary"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "Vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "Sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "Patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "verified",
+    "confidence": 0.95,
+    "aliases": [
+      "Acqua di Parma Colonia",
+      "AdP Colonia"
+    ],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "officialManufacturer",
+        "sourceName": "Acqua di Parma official product page",
+        "sourceURL": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+        "field": "notes",
+        "value": "top: Lemon, Sweet orange, Calabrian bergamot; heart: Lavender, Rose, Verbena, Rosemary; base: Vetiver, Sandalwood, Patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.95
+      },
+      {
+        "sourceType": "officialManufacturer",
+        "sourceName": "Acqua di Parma official product page",
+        "sourceURL": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+        "field": "family",
+        "value": "citrus, aromatic, woody",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.9
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-chance-eau-fraiche",
+    "brand": "Chanel",
+    "name": "Chance Eau Fraiche",
+    "displayName": "Chance Eau Fraiche",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "citrus"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "citrus",
+        "noteId": "citrus"
+      },
+      {
+        "raw": "pink pepper",
+        "noteId": "pink-pepper"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "water lily",
+        "noteId": "water-lily"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: citrus, pink pepper; heart: jasmine, water lily; base: amber, patchouli, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "jean-paul-gaultier-le-male",
+    "brand": "Jean Paul Gaultier",
+    "name": "Le Male",
+    "displayName": "Le Male",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aromatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "mint",
+        "noteId": "mint"
+      },
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "cinnamon",
+        "noteId": "cinnamon"
+      },
+      {
+        "raw": "cumin",
+        "noteId": "cumin"
+      },
+      {
+        "raw": "orange blossom",
+        "noteId": "orange-blossom"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: mint, lavender, bergamot; heart: cinnamon, cumin, orange blossom; base: vanilla, tonka bean, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dior-fahrenheit",
+    "brand": "Dior",
+    "name": "Fahrenheit",
+    "displayName": "Fahrenheit",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aromatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "mandarin orange",
+        "noteId": "mandarin"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "violet leaf",
+        "noteId": "violet-leaf"
+      },
+      {
+        "raw": "nutmeg",
+        "noteId": "nutmeg"
+      },
+      {
+        "raw": "carnation",
+        "noteId": "carnation"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: lavender, bergamot, mandarin orange; heart: violet leaf, nutmeg, carnation; base: leather, sandalwood, vetiver",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "azzaro-pour-homme",
+    "brand": "Azzaro",
+    "name": "Pour Homme",
+    "displayName": "Pour Homme",
+    "concentration": "eauDeToilette",
+    "releaseYear": 1978,
+    "genderMarketing": "masculine",
+    "family": [
+      "aromatic",
+      "woody"
+    ],
+    "accords": [
+      "aromatic",
+      "woody",
+      "leather",
+      "amber"
+    ],
+    "perfumers": [
+      "Gerard Anthony",
+      "Richard Wirtz",
+      "Martin Heiddenreich"
+    ],
+    "topNotes": [
+      {
+        "raw": "Lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "Lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "Caraway",
+        "noteId": "caraway"
+      },
+      {
+        "raw": "Basil",
+        "noteId": "basil"
+      },
+      {
+        "raw": "Bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "Clary sage",
+        "noteId": "clary-sage"
+      },
+      {
+        "raw": "Iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "Star anise",
+        "noteId": "star-anise"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "Vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "Cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "Sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "Patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "Juniper berries",
+        "noteId": "juniper-berries"
+      },
+      {
+        "raw": "Cardamom",
+        "noteId": "cardamom"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "Oakmoss",
+        "noteId": "oakmoss"
+      },
+      {
+        "raw": "Leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "Amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "Musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "Tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "verified",
+    "confidence": 0.95,
+    "aliases": [
+      "Azzaro Homme",
+      "Azzaro Pour Homme EDT"
+    ],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "multiSourceConsensus",
+        "sourceName": "Multiple independent published fragrance-note listings in agreement (no single official brand pyramid page located)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: Lavender, Lemon, Caraway, Basil, Bergamot, Clary sage, Iris, Star anise; heart: Vetiver, Cedar, Sandalwood, Patchouli, Juniper berries, Cardamom; base: Oakmoss, Leather, Amber, Musk, Tonka bean",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.85
+      },
+      {
+        "sourceType": "multiSourceConsensus",
+        "sourceName": "Multiple independent published fragrance-note listings in agreement",
+        "sourceURL": null,
+        "field": "perfumers",
+        "value": "Gerard Anthony, Richard Wirtz, Martin Heiddenreich",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.8
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "paco-rabanne-pour-homme",
+    "brand": "Paco Rabanne",
+    "name": "Pour Homme",
+    "displayName": "Pour Homme",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aromatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "carnation",
+        "noteId": "carnation"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "oakmoss",
+        "noteId": "oakmoss"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: lavender, bergamot; heart: carnation, sandalwood; base: oakmoss, tonka bean, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "guy-laroche-drakkar-noir",
+    "brand": "Guy Laroche",
+    "name": "Drakkar Noir",
+    "displayName": "Drakkar Noir",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aromatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "rosemary",
+        "noteId": "rosemary"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "pine",
+        "noteId": "pine"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "oakmoss",
+        "noteId": "oakmoss"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: lavender, bergamot, rosemary; heart: jasmine, patchouli, pine; base: oakmoss, sandalwood, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "versace-eros",
+    "brand": "Versace",
+    "name": "Eros",
+    "displayName": "Eros",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aromatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "mint",
+        "noteId": "mint"
+      },
+      {
+        "raw": "green apple",
+        "noteId": "green-apple"
+      },
+      {
+        "raw": "lemon",
+        "noteId": "lemon"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "geranium",
+        "noteId": "geranium"
+      },
+      {
+        "raw": "ambroxan",
+        "noteId": "ambroxan"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: mint, green apple, lemon; heart: tonka bean, geranium, ambroxan; base: vanilla, cedar, vetiver",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "hermes-terre-dhermes",
+    "brand": "Hermes",
+    "name": "Terre d'Hermes",
+    "displayName": "Terre d'Hermes",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "orange",
+        "noteId": "orange"
+      },
+      {
+        "raw": "grapefruit",
+        "noteId": "grapefruit"
+      },
+      {
+        "raw": "pepper",
+        "noteId": "black-pepper"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "flint",
+        "noteId": "flint"
+      },
+      {
+        "raw": "pelargonium",
+        "noteId": "pelargonium"
+      },
+      {
+        "raw": "rosemary",
+        "noteId": "rosemary"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: orange, grapefruit, pepper; heart: flint, pelargonium, rosemary; base: cedar, vetiver, benzoin",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "le-labo-santal-33",
+    "brand": "Le Labo",
+    "name": "Santal 33",
+    "displayName": "Santal 33",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      },
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "violet",
+        "noteId": "violet"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "papyrus",
+        "noteId": "papyrus"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cedarwood",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: cardamom, iris, violet; heart: sandalwood, papyrus; base: cedarwood, leather, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dior-dior-homme",
+    "brand": "Dior",
+    "name": "Dior Homme",
+    "displayName": "Dior Homme",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "cocoa",
+        "noteId": "cocoa"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, lavender; heart: iris, cocoa; base: leather, vetiver, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "tom-ford-oud-wood",
+    "brand": "Tom Ford",
+    "name": "Oud Wood",
+    "displayName": "Oud Wood",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "rosewood",
+        "noteId": "rosewood"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "oud",
+        "noteId": "oud"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: rosewood, cardamom; heart: oud, sandalwood; base: vetiver, tonka bean, amber",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-bois-des-iles",
+    "brand": "Chanel",
+    "name": "Bois des Iles",
+    "displayName": "Bois des Iles",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "aldehydes",
+        "noteId": "aldehydes"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "ylang ylang",
+        "noteId": "ylang-ylang"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, aldehydes; heart: sandalwood, ylang ylang; base: vetiver, benzoin, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "escentric-molecules-molecule-01",
+    "brand": "Escentric Molecules",
+    "name": "Molecule 01",
+    "displayName": "Molecule 01",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "iso e super",
+        "noteId": "iso-e-super"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "woody musk",
+        "noteId": "musk"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "soft cedar",
+        "noteId": "soft-cedar"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: iso e super; heart: woody musk; base: soft cedar",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "yves-saint-laurent-lhomme",
+    "brand": "Yves Saint Laurent",
+    "name": "L'Homme",
+    "displayName": "L'Homme",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "ginger",
+        "noteId": "ginger"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "violet leaf",
+        "noteId": "violet-leaf"
+      },
+      {
+        "raw": "basil",
+        "noteId": "basil"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, ginger; heart: violet leaf, basil; base: cedar, vetiver, tonka bean",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "creed-original-vetiver",
+    "brand": "Creed",
+    "name": "Original Vetiver",
+    "displayName": "Original Vetiver",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "mandarin",
+        "noteId": "mandarin"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "violet leaf",
+        "noteId": "violet-leaf"
+      },
+      {
+        "raw": "pimento",
+        "noteId": "pimento"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, mandarin; heart: violet leaf, pimento; base: vetiver, sandalwood, tonka bean",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-antaeus",
+    "brand": "Chanel",
+    "name": "Antaeus",
+    "displayName": "Antaeus",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "clary sage",
+        "noteId": "clary-sage"
+      },
+      {
+        "raw": "coriander",
+        "noteId": "coriander"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "thyme",
+        "noteId": "thyme"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "castoreum",
+        "noteId": "castoreum"
+      },
+      {
+        "raw": "oakmoss",
+        "noteId": "oakmoss"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: clary sage, coriander, bergamot; heart: rose, thyme, jasmine; base: castoreum, oakmoss, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "hugo-boss-boss-bottled",
+    "brand": "Hugo Boss",
+    "name": "Boss Bottled",
+    "displayName": "Boss Bottled",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "apple",
+        "noteId": "apple"
+      },
+      {
+        "raw": "plum",
+        "noteId": "plum"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "cinnamon",
+        "noteId": "cinnamon"
+      },
+      {
+        "raw": "carnation",
+        "noteId": "carnation"
+      },
+      {
+        "raw": "geranium",
+        "noteId": "geranium"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: apple, plum, bergamot; heart: cinnamon, carnation, geranium; base: sandalwood, cedar, vanilla",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "amouage-interlude-man",
+    "brand": "Amouage",
+    "name": "Interlude Man",
+    "displayName": "Interlude Man",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "oregano",
+        "noteId": "oregano"
+      },
+      {
+        "raw": "pepper",
+        "noteId": "black-pepper"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "incense",
+        "noteId": "incense"
+      },
+      {
+        "raw": "opoponax",
+        "noteId": "opoponax"
+      },
+      {
+        "raw": "labdanum",
+        "noteId": "labdanum"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "oud",
+        "noteId": "oud"
+      },
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: oregano, pepper, bergamot; heart: incense, opoponax, labdanum; base: oud, leather, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "valentino-uomo-born-in-roma",
+    "brand": "Valentino Uomo",
+    "name": "Born in Roma",
+    "displayName": "Born in Roma",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "woody"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "violet leaf",
+        "noteId": "violet-leaf"
+      },
+      {
+        "raw": "mineral notes",
+        "noteId": "mineral-notes"
+      },
+      {
+        "raw": "salt",
+        "noteId": "salt"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "sage",
+        "noteId": "clary-sage"
+      },
+      {
+        "raw": "ginger",
+        "noteId": "ginger"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "woody notes",
+        "noteId": "woody-notes"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: violet leaf, mineral notes, salt; heart: sage, ginger; base: vetiver, woody notes",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-bleu-de-chanel-edt",
+    "brand": "Chanel",
+    "name": "Bleu de Chanel",
+    "displayName": "Bleu de Chanel EDT",
+    "concentration": "eauDeToilette",
+    "releaseYear": 2010,
+    "genderMarketing": "masculine",
+    "family": [
+      "woody",
+      "aromatic"
+    ],
+    "accords": [
+      "woody",
+      "citrus",
+      "aromatic",
+      "amber"
+    ],
+    "perfumers": [
+      "Jacques Polge"
+    ],
+    "topNotes": [
+      {
+        "raw": "Grapefruit",
+        "noteId": "grapefruit"
+      },
+      {
+        "raw": "Lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "Mint",
+        "noteId": "mint"
+      },
+      {
+        "raw": "Pink pepper",
+        "noteId": "pink-pepper"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "Ginger",
+        "noteId": "ginger"
+      },
+      {
+        "raw": "Nutmeg",
+        "noteId": "nutmeg"
+      },
+      {
+        "raw": "Jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "Iso E Super",
+        "noteId": "iso-e-super"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "Incense",
+        "noteId": "incense"
+      },
+      {
+        "raw": "Cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "Sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "Vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "Patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "Labdanum",
+        "noteId": "labdanum"
+      },
+      {
+        "raw": "White musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "verified",
+    "confidence": 0.95,
+    "aliases": [
+      "Bleu De Chanel",
+      "BDC",
+      "Bleu de Chanel Eau de Toilette"
+    ],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "officialManufacturer",
+        "sourceName": "Chanel official product materials, corroborated by Wikipedia's summary of the published pyramid",
+        "sourceURL": "https://en.wikipedia.org/wiki/Bleu_de_Chanel",
+        "field": "notes",
+        "value": "top: Grapefruit, Lemon, Mint, Pink pepper; heart: Ginger, Nutmeg, Jasmine, Iso E Super; base: Incense, Cedar, Sandalwood, Vetiver, Patchouli, Labdanum, White musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.95
+      },
+      {
+        "sourceType": "officialManufacturer",
+        "sourceName": "Wikipedia (open data), citing Chanel/press materials",
+        "sourceURL": "https://en.wikipedia.org/wiki/Bleu_de_Chanel",
+        "field": "perfumers",
+        "value": "Jacques Polge",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.9
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "tom-ford-amber-absolute",
+    "brand": "Tom Ford",
+    "name": "Amber Absolute",
+    "displayName": "Amber Absolute",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "labdanum",
+        "noteId": "labdanum"
+      },
+      {
+        "raw": "amber resin",
+        "noteId": "amber"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: amber; heart: labdanum, amber resin; base: benzoin, vanilla, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "guerlain-shalimar",
+    "brand": "Guerlain",
+    "name": "Shalimar",
+    "displayName": "Shalimar",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "lemon",
+        "noteId": "lemon"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, lemon; heart: iris, jasmine; base: vanilla, amber, tonka bean",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "yves-saint-laurent-opium-pour-homme",
+    "brand": "Yves Saint Laurent",
+    "name": "Opium Pour Homme",
+    "displayName": "Opium Pour Homme",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      },
+      {
+        "raw": "coriander",
+        "noteId": "coriander"
+      },
+      {
+        "raw": "star anise",
+        "noteId": "star-anise"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "tobacco leaf",
+        "noteId": "tobacco"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "myrrh",
+        "noteId": "myrrh"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: cardamom, coriander, star anise; heart: cedar, patchouli, tobacco leaf; base: amber, vanilla, myrrh",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "serge-lutens-ambre-sultan",
+    "brand": "Serge Lutens",
+    "name": "Ambre Sultan",
+    "displayName": "Ambre Sultan",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bay leaf",
+        "noteId": "bay-leaf"
+      },
+      {
+        "raw": "oregano",
+        "noteId": "oregano"
+      },
+      {
+        "raw": "myrtle",
+        "noteId": "myrtle"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "labdanum",
+        "noteId": "labdanum"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bay leaf, oregano, myrtle; heart: labdanum, amber, benzoin; base: sandalwood, vanilla, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "tom-ford-tobacco-vanille",
+    "brand": "Tom Ford",
+    "name": "Tobacco Vanille",
+    "displayName": "Tobacco Vanille",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "tobacco leaf",
+        "noteId": "tobacco"
+      },
+      {
+        "raw": "spices",
+        "noteId": "spices"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "tobacco blossom",
+        "noteId": "tobacco"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "dried fruit",
+        "noteId": "dried-fruit"
+      },
+      {
+        "raw": "woody notes",
+        "noteId": "woody-notes"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: tobacco leaf, spices; heart: tonka bean, tobacco blossom; base: vanilla, dried fruit, woody notes",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "amouage-jubilation-xxv",
+    "brand": "Amouage",
+    "name": "Jubilation XXV",
+    "displayName": "Jubilation XXV",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "blackberry",
+        "noteId": "blackberry"
+      },
+      {
+        "raw": "frankincense",
+        "noteId": "frankincense"
+      },
+      {
+        "raw": "orange",
+        "noteId": "orange"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "honey",
+        "noteId": "honey"
+      },
+      {
+        "raw": "cinnamon",
+        "noteId": "cinnamon"
+      },
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "oud",
+        "noteId": "oud"
+      },
+      {
+        "raw": "myrrh",
+        "noteId": "myrrh"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: blackberry, frankincense, orange; heart: honey, cinnamon, rose; base: oud, myrrh, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dior-ambre-nuit",
+    "brand": "Dior",
+    "name": "Ambre Nuit",
+    "displayName": "Ambre Nuit",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "plum",
+        "noteId": "plum"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "orris",
+        "noteId": "iris"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: rose, plum; heart: amber, orris; base: patchouli, vanilla, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "prada-amber-pour-homme",
+    "brand": "Prada",
+    "name": "Amber Pour Homme",
+    "displayName": "Amber Pour Homme",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: amber, bergamot, cardamom; heart: iris, cedar; base: leather, patchouli, tonka bean",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "hermes-ambre-narguile",
+    "brand": "Hermes",
+    "name": "Ambre Narguile",
+    "displayName": "Ambre Narguile",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "orange",
+        "noteId": "orange"
+      },
+      {
+        "raw": "honey",
+        "noteId": "honey"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "rum",
+        "noteId": "rum"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "coconut milk",
+        "noteId": "coconut-milk"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "tobacco",
+        "noteId": "tobacco"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: orange, honey; heart: rum, tonka bean, coconut milk; base: benzoin, vanilla, tobacco",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "guerlain-habit-rouge",
+    "brand": "Guerlain",
+    "name": "Habit Rouge",
+    "displayName": "Habit Rouge",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "orange",
+        "noteId": "orange"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "cinnamon",
+        "noteId": "cinnamon"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, lemon, orange; heart: rose, cinnamon, sandalwood; base: leather, vanilla, amber",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "bvlgari-man-in-black",
+    "brand": "Bvlgari",
+    "name": "Man in Black",
+    "displayName": "Man in Black",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "spices",
+        "noteId": "spices"
+      },
+      {
+        "raw": "rum",
+        "noteId": "rum"
+      },
+      {
+        "raw": "tobacco",
+        "noteId": "tobacco"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "tuberose",
+        "noteId": "tuberose"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "guaiac wood",
+        "noteId": "guaiac-wood"
+      },
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: spices, rum, tobacco; heart: leather, iris, tuberose; base: tonka bean, guaiac wood, benzoin",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "diptyque-eau-duelle",
+    "brand": "Diptyque",
+    "name": "Eau Duelle",
+    "displayName": "Eau Duelle",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "amber"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "green tea",
+        "noteId": "green-tea"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "pepper",
+        "noteId": "black-pepper"
+      },
+      {
+        "raw": "incense",
+        "noteId": "incense"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "oud",
+        "noteId": "oud"
+      },
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: green tea, cardamom, bergamot; heart: pepper, incense; base: vanilla, oud, benzoin",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "yves-saint-laurent-la-nuit-de-lhomme",
+    "brand": "Yves Saint Laurent",
+    "name": "La Nuit de L'Homme",
+    "displayName": "La Nuit de L'Homme",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "spicy"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "coumarin",
+        "noteId": "coumarin"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: cardamom, bergamot; heart: lavender, cedar; base: vetiver, coumarin",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "viktor-and-rolf-spicebomb",
+    "brand": "Viktor & Rolf",
+    "name": "Spicebomb",
+    "displayName": "Spicebomb",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "spicy"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "grapefruit",
+        "noteId": "grapefruit"
+      },
+      {
+        "raw": "pink pepper",
+        "noteId": "pink-pepper"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "cinnamon",
+        "noteId": "cinnamon"
+      },
+      {
+        "raw": "saffron",
+        "noteId": "saffron"
+      },
+      {
+        "raw": "paprika",
+        "noteId": "paprika"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "tobacco",
+        "noteId": "tobacco"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, grapefruit, pink pepper; heart: cinnamon, saffron, paprika; base: tobacco, vetiver, leather",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "prada-lhomme-intense",
+    "brand": "Prada",
+    "name": "L'Homme Intense",
+    "displayName": "L'Homme Intense",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "spicy"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "black pepper",
+        "noteId": "black-pepper"
+      },
+      {
+        "raw": "neroli",
+        "noteId": "neroli"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: black pepper, neroli, cardamom; heart: iris, amber; base: patchouli, cedar, tonka bean",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "yves-saint-laurent-m7",
+    "brand": "Yves Saint Laurent",
+    "name": "M7",
+    "displayName": "M7",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "spicy"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "fig leaf",
+        "noteId": "fig-leaf"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      },
+      {
+        "raw": "coriander",
+        "noteId": "coriander"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "incense",
+        "noteId": "incense"
+      },
+      {
+        "raw": "orange blossom",
+        "noteId": "orange-blossom"
+      },
+      {
+        "raw": "cinnamon",
+        "noteId": "cinnamon"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "oud",
+        "noteId": "oud"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: fig leaf, cardamom, coriander; heart: incense, orange blossom, cinnamon; base: oud, amber, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-egoiste",
+    "brand": "Chanel",
+    "name": "Egoiste",
+    "displayName": "Egoiste",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "spicy"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "coriander",
+        "noteId": "coriander"
+      },
+      {
+        "raw": "cinnamon",
+        "noteId": "cinnamon"
+      },
+      {
+        "raw": "rosewood",
+        "noteId": "rosewood"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "castoreum",
+        "noteId": "castoreum"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: coriander, cinnamon, rosewood; heart: sandalwood, rose; base: vanilla, castoreum, cedar",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-no-5",
+    "brand": "Chanel",
+    "name": "No 5",
+    "displayName": "No 5",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "aldehydes",
+        "noteId": "aldehydes"
+      },
+      {
+        "raw": "lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "neroli",
+        "noteId": "neroli"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "lily of the valley",
+        "noteId": "lily-of-the-valley"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: aldehydes, lemon, neroli; heart: jasmine, rose, lily of the valley; base: sandalwood, vanilla, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dior-jadore",
+    "brand": "Dior",
+    "name": "J'adore",
+    "displayName": "J'adore",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "pear",
+        "noteId": "pear"
+      },
+      {
+        "raw": "melon",
+        "noteId": "melon"
+      },
+      {
+        "raw": "mandarin",
+        "noteId": "mandarin"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "tuberose",
+        "noteId": "tuberose"
+      },
+      {
+        "raw": "orchid",
+        "noteId": "orchid"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "blackberry",
+        "noteId": "blackberry"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: pear, melon, mandarin; heart: jasmine, tuberose, orchid; base: musk, blackberry, cedar",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "lancome-la-vie-est-belle",
+    "brand": "Lancome",
+    "name": "La Vie Est Belle",
+    "displayName": "La Vie Est Belle",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "black currant",
+        "noteId": "black-currant"
+      },
+      {
+        "raw": "pear",
+        "noteId": "pear"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "praline",
+        "noteId": "praline"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: black currant, pear; heart: iris, jasmine; base: praline, vanilla, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "gucci-bloom",
+    "brand": "Gucci",
+    "name": "Bloom",
+    "displayName": "Bloom",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "green notes",
+        "noteId": "green-notes"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "tuberose",
+        "noteId": "tuberose"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "orange blossom",
+        "noteId": "orange-blossom"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: green notes; heart: tuberose, jasmine, orange blossom; base: musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "yves-saint-laurent-black-opium",
+    "brand": "Yves Saint Laurent",
+    "name": "Black Opium",
+    "displayName": "Black Opium",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "pink pepper",
+        "noteId": "pink-pepper"
+      },
+      {
+        "raw": "orange blossom",
+        "noteId": "orange-blossom"
+      },
+      {
+        "raw": "pear",
+        "noteId": "pear"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "coffee",
+        "noteId": "coffee"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "almond",
+        "noteId": "almond"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: pink pepper, orange blossom, pear; heart: coffee, jasmine, almond; base: vanilla, patchouli, cedar",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "marc-jacobs-daisy",
+    "brand": "Marc Jacobs",
+    "name": "Daisy",
+    "displayName": "Daisy",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "strawberry",
+        "noteId": "strawberry"
+      },
+      {
+        "raw": "violet leaf",
+        "noteId": "violet-leaf"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "violet",
+        "noteId": "violet"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "woods",
+        "noteId": "woods"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: strawberry, violet leaf; heart: jasmine, violet; base: musk, woods",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chloe-eau-de-parfum",
+    "brand": "Chloe",
+    "name": "Eau de Parfum",
+    "displayName": "Eau de Parfum",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "peony",
+        "noteId": "peony"
+      },
+      {
+        "raw": "freesia",
+        "noteId": "freesia"
+      },
+      {
+        "raw": "lychee",
+        "noteId": "lychee"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "magnolia",
+        "noteId": "magnolia"
+      },
+      {
+        "raw": "lily",
+        "noteId": "lily"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: peony, freesia, lychee; heart: rose, magnolia, lily; base: cedar, amber, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "viktor-and-rolf-flowerbomb",
+    "brand": "Viktor & Rolf",
+    "name": "Flowerbomb",
+    "displayName": "Flowerbomb",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "tea",
+        "noteId": "tea"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "orchid",
+        "noteId": "orchid"
+      },
+      {
+        "raw": "freesia",
+        "noteId": "freesia"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, tea; heart: jasmine, orchid, freesia; base: patchouli, vanilla, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dior-miss-dior",
+    "brand": "Dior",
+    "name": "Miss Dior",
+    "displayName": "Miss Dior",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "mandarin",
+        "noteId": "mandarin"
+      },
+      {
+        "raw": "blood orange",
+        "noteId": "orange"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "peony",
+        "noteId": "peony"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: mandarin, blood orange; heart: rose, peony; base: musk, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "versace-bright-crystal",
+    "brand": "Versace",
+    "name": "Bright Crystal",
+    "displayName": "Bright Crystal",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "pomegranate",
+        "noteId": "pomegranate"
+      },
+      {
+        "raw": "yuzu",
+        "noteId": "yuzu"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "peony",
+        "noteId": "peony"
+      },
+      {
+        "raw": "magnolia",
+        "noteId": "magnolia"
+      },
+      {
+        "raw": "lotus",
+        "noteId": "lotus"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "mahogany",
+        "noteId": "mahogany"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: pomegranate, yuzu; heart: peony, magnolia, lotus; base: musk, mahogany, amber",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "etat-libre-dorange-rossy-de-palma",
+    "brand": "Etat Libre d'Orange",
+    "name": "Rossy de Palma",
+    "displayName": "Rossy de Palma",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "ginger",
+        "noteId": "ginger"
+      },
+      {
+        "raw": "pepper",
+        "noteId": "black-pepper"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "geranium",
+        "noteId": "geranium"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "incense",
+        "noteId": "incense"
+      },
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: ginger, pepper, bergamot; heart: rose, geranium, jasmine; base: patchouli, incense, benzoin",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "giorgio-armani-my-way",
+    "brand": "Giorgio Armani",
+    "name": "My Way",
+    "displayName": "My Way",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "floral"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "orange blossom",
+        "noteId": "orange-blossom"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "tuberose",
+        "noteId": "tuberose"
+      },
+      {
+        "raw": "indian jasmine",
+        "noteId": "jasmine"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "white musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, orange blossom; heart: tuberose, indian jasmine; base: vanilla, cedar, white musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "prada-candy",
+    "brand": "Prada",
+    "name": "Candy",
+    "displayName": "Candy",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "caramel",
+        "noteId": "caramel"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "powdery notes",
+        "noteId": "powdery-notes"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: caramel; heart: musk, benzoin; base: vanilla, powdery notes",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "thierry-mugler-angel",
+    "brand": "Thierry Mugler",
+    "name": "Angel",
+    "displayName": "Angel",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "mandarin",
+        "noteId": "mandarin"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "honey",
+        "noteId": "honey"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "chocolate",
+        "noteId": "chocolate"
+      },
+      {
+        "raw": "caramel",
+        "noteId": "caramel"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, mandarin; heart: honey, patchouli, jasmine; base: chocolate, caramel, vanilla",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "kayali-vanilla-28",
+    "brand": "Kayali",
+    "name": "Vanilla 28",
+    "displayName": "Vanilla 28",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "vanilla orchid",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "brown sugar",
+        "noteId": "brown-sugar"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: vanilla orchid, jasmine; heart: brown sugar, tonka bean; base: amber, musk, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "lattafa-khamrah",
+    "brand": "Lattafa",
+    "name": "Khamrah",
+    "displayName": "Khamrah",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "cinnamon",
+        "noteId": "cinnamon"
+      },
+      {
+        "raw": "nutmeg",
+        "noteId": "nutmeg"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "dates",
+        "noteId": "dates"
+      },
+      {
+        "raw": "praline",
+        "noteId": "praline"
+      },
+      {
+        "raw": "tuberose",
+        "noteId": "tuberose"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "amberwood",
+        "noteId": "amberwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: cinnamon, nutmeg, bergamot; heart: dates, praline, tuberose; base: vanilla, tonka bean, amberwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "ariana-grande-cloud",
+    "brand": "Ariana Grande",
+    "name": "Cloud",
+    "displayName": "Cloud",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "pear",
+        "noteId": "pear"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "whipped cream",
+        "noteId": "whipped-cream"
+      },
+      {
+        "raw": "coconut",
+        "noteId": "coconut"
+      },
+      {
+        "raw": "praline",
+        "noteId": "praline"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "woody notes",
+        "noteId": "woody-notes"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: lavender, pear, bergamot; heart: whipped cream, coconut, praline; base: musk, woody notes",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "montale-chocolate-greedy",
+    "brand": "Montale",
+    "name": "Chocolate Greedy",
+    "displayName": "Chocolate Greedy",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bitter orange",
+        "noteId": "orange"
+      },
+      {
+        "raw": "cacao",
+        "noteId": "cacao"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "dried fruits",
+        "noteId": "dried-fruits"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "coffee",
+        "noteId": "coffee"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bitter orange, cacao; heart: vanilla, dried fruits; base: tonka bean, coffee",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "guerlain-spiritueuse-double-vanille",
+    "brand": "Guerlain",
+    "name": "Spiritueuse Double Vanille",
+    "displayName": "Spiritueuse Double Vanille",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "benzoin",
+        "noteId": "benzoin"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "incense",
+        "noteId": "incense"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, vanilla; heart: jasmine, benzoin; base: incense, tonka bean, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "jean-paul-gaultier-le-male-elixir",
+    "brand": "Jean Paul Gaultier",
+    "name": "Le Male Elixir",
+    "displayName": "Le Male Elixir",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "mint",
+        "noteId": "mint"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cacao",
+        "noteId": "cacao"
+      },
+      {
+        "raw": "amber woods",
+        "noteId": "amber-woods"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: lavender, mint; heart: vanilla, tonka bean; base: cacao, amber woods, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "nasomatto-black-afgano",
+    "brand": "Nasomatto",
+    "name": "Black Afgano",
+    "displayName": "Black Afgano",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "gourmand"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "cannabis accord",
+        "noteId": "cannabis-accord"
+      },
+      {
+        "raw": "green notes",
+        "noteId": "green-notes"
+      },
+      {
+        "raw": "saffron",
+        "noteId": "saffron"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "coffee",
+        "noteId": "coffee"
+      },
+      {
+        "raw": "tobacco",
+        "noteId": "tobacco"
+      },
+      {
+        "raw": "resins",
+        "noteId": "resins"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "oud",
+        "noteId": "oud"
+      },
+      {
+        "raw": "incense",
+        "noteId": "incense"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: cannabis accord, green notes, saffron; heart: coffee, tobacco, resins; base: oud, incense, amber",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "issey-miyake-leau-dissey",
+    "brand": "Issey Miyake",
+    "name": "L'Eau d'Issey",
+    "displayName": "L'Eau d'Issey",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "yuzu",
+        "noteId": "yuzu"
+      },
+      {
+        "raw": "water lily",
+        "noteId": "water-lily"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "freesia",
+        "noteId": "freesia"
+      },
+      {
+        "raw": "carnation",
+        "noteId": "carnation"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: yuzu, water lily; heart: freesia, carnation; base: sandalwood, musk, amber",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "bvlgari-aqva-pour-homme",
+    "brand": "Bvlgari",
+    "name": "Aqva Pour Homme",
+    "displayName": "Aqva Pour Homme",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "sea notes",
+        "noteId": "sea-notes"
+      },
+      {
+        "raw": "rosemary",
+        "noteId": "rosemary"
+      },
+      {
+        "raw": "mandarin",
+        "noteId": "mandarin"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "posidonia",
+        "noteId": "posidonia"
+      },
+      {
+        "raw": "petitgrain",
+        "noteId": "petitgrain"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "akigalawood",
+        "noteId": "akigalawood"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: sea notes, rosemary, mandarin; heart: posidonia, petitgrain; base: amber, akigalawood, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "kenzo-leau-par-kenzo",
+    "brand": "Kenzo",
+    "name": "L'Eau Par Kenzo",
+    "displayName": "L'Eau Par Kenzo",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "watery notes",
+        "noteId": "sea-notes"
+      },
+      {
+        "raw": "cyclamen",
+        "noteId": "cyclamen"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "lily",
+        "noteId": "lily"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: watery notes, cyclamen; heart: musk, lily; base: cedar, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "issey-miyake-leau-bleue",
+    "brand": "Issey Miyake",
+    "name": "L'Eau Bleue",
+    "displayName": "L'Eau Bleue",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "yuzu",
+        "noteId": "yuzu"
+      },
+      {
+        "raw": "star anise",
+        "noteId": "star-anise"
+      },
+      {
+        "raw": "grapefruit",
+        "noteId": "grapefruit"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "nutmeg",
+        "noteId": "nutmeg"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: yuzu, star anise, grapefruit; heart: nutmeg, cedar; base: musk, amber, patchouli",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "nautica-voyage",
+    "brand": "Nautica",
+    "name": "Voyage",
+    "displayName": "Voyage",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "apple",
+        "noteId": "apple"
+      },
+      {
+        "raw": "pineapple",
+        "noteId": "pineapple"
+      },
+      {
+        "raw": "water notes",
+        "noteId": "sea-notes"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "sea moss",
+        "noteId": "sea-moss"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: apple, pineapple, water notes; heart: sea moss, cardamom, jasmine; base: musk, cedar, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "ralph-lauren-polo-sport",
+    "brand": "Ralph Lauren",
+    "name": "Polo Sport",
+    "displayName": "Polo Sport",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "tangerine",
+        "noteId": "tangerine"
+      },
+      {
+        "raw": "artemisia",
+        "noteId": "artemisia"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "nutmeg",
+        "noteId": "nutmeg"
+      },
+      {
+        "raw": "geranium",
+        "noteId": "geranium"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: tangerine, artemisia; heart: nutmeg, geranium; base: musk, cedar, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "salvatore-ferragamo-acqua-essenziale",
+    "brand": "Salvatore Ferragamo",
+    "name": "Acqua Essenziale",
+    "displayName": "Acqua Essenziale",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      },
+      {
+        "raw": "star anise",
+        "noteId": "star-anise"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "neroli",
+        "noteId": "neroli"
+      },
+      {
+        "raw": "black pepper",
+        "noteId": "black-pepper"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "cedarwood",
+        "noteId": "cedar"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, cardamom, star anise; heart: neroli, black pepper; base: musk, cedarwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "hugo-boss-bottled-unlimited",
+    "brand": "Hugo Boss",
+    "name": "Bottled Unlimited",
+    "displayName": "Bottled Unlimited",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "grapefruit",
+        "noteId": "grapefruit"
+      },
+      {
+        "raw": "apple",
+        "noteId": "apple"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "guava",
+        "noteId": "guava"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cedarwood",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: grapefruit, apple; heart: guava, patchouli; base: cedarwood, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "davidoff-cool-water",
+    "brand": "Davidoff",
+    "name": "Cool Water",
+    "displayName": "Cool Water",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "aquatic"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "mint",
+        "noteId": "mint"
+      },
+      {
+        "raw": "green notes",
+        "noteId": "green-notes"
+      },
+      {
+        "raw": "coriander",
+        "noteId": "coriander"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "geranium",
+        "noteId": "geranium"
+      },
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "tobacco",
+        "noteId": "tobacco"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: mint, green notes, coriander; heart: geranium, jasmine, sandalwood; base: musk, tobacco, amber",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-no-19",
+    "brand": "Chanel",
+    "name": "No 19",
+    "displayName": "No 19",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "green"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "green notes",
+        "noteId": "green-notes"
+      },
+      {
+        "raw": "galbanum",
+        "noteId": "galbanum"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "oakmoss",
+        "noteId": "oakmoss"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: green notes, galbanum; heart: iris, rose; base: vetiver, leather, oakmoss",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "hermes-un-jardin-sur-le-nil",
+    "brand": "Hermes",
+    "name": "Un Jardin sur le Nil",
+    "displayName": "Un Jardin sur le Nil",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "green"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "green mango",
+        "noteId": "green-mango"
+      },
+      {
+        "raw": "tomato leaf",
+        "noteId": "tomato-leaf"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "lotus",
+        "noteId": "lotus"
+      },
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "incense",
+        "noteId": "incense"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: green mango, tomato leaf; heart: lotus, iris; base: incense, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "aramis-aramis",
+    "brand": "Aramis",
+    "name": "Aramis",
+    "displayName": "Aramis",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "green"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "green notes",
+        "noteId": "green-notes"
+      },
+      {
+        "raw": "citrus",
+        "noteId": "citrus"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "oakmoss",
+        "noteId": "oakmoss"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: green notes, citrus; heart: patchouli, cardamom; base: leather, oakmoss, musk",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "guerlain-vetiver",
+    "brand": "Guerlain",
+    "name": "Vetiver",
+    "displayName": "Vetiver",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "green"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "lemon",
+        "noteId": "lemon"
+      },
+      {
+        "raw": "neroli",
+        "noteId": "neroli"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "nutmeg",
+        "noteId": "nutmeg"
+      },
+      {
+        "raw": "tobacco",
+        "noteId": "tobacco"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "tonka bean",
+        "noteId": "tonka-bean"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, lemon, neroli; heart: nutmeg, tobacco; base: vetiver, tonka bean",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "ralph-lauren-polo-green",
+    "brand": "Ralph Lauren",
+    "name": "Polo Green",
+    "displayName": "Polo Green",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "green"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "artemisia",
+        "noteId": "artemisia"
+      },
+      {
+        "raw": "thyme",
+        "noteId": "thyme"
+      },
+      {
+        "raw": "pineapple",
+        "noteId": "pineapple"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "pine",
+        "noteId": "pine"
+      },
+      {
+        "raw": "juniper",
+        "noteId": "juniper"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "leather",
+        "noteId": "leather"
+      },
+      {
+        "raw": "oakmoss",
+        "noteId": "oakmoss"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: artemisia, thyme, pineapple; heart: pine, juniper; base: leather, oakmoss",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "bottega-veneta-essence-aromatique",
+    "brand": "Bottega Veneta",
+    "name": "Essence Aromatique",
+    "displayName": "Essence Aromatique",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "green"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "green notes",
+        "noteId": "green-notes"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "petitgrain",
+        "noteId": "petitgrain"
+      },
+      {
+        "raw": "artemisia",
+        "noteId": "artemisia"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "incense",
+        "noteId": "incense"
+      },
+      {
+        "raw": "coriander",
+        "noteId": "coriander"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: green notes; heart: petitgrain, artemisia; base: incense, coriander",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "chanel-pour-monsieur",
+    "brand": "Chanel",
+    "name": "Pour Monsieur",
+    "displayName": "Pour Monsieur",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "green"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "lemon",
+        "noteId": "lemon"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "coriander",
+        "noteId": "coriander"
+      },
+      {
+        "raw": "basil",
+        "noteId": "basil"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "oakmoss",
+        "noteId": "oakmoss"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, lemon; heart: coriander, basil; base: vetiver, oakmoss",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "acqua-di-parma-fico-di-amalfi",
+    "brand": "Acqua di Parma",
+    "name": "Fico di Amalfi",
+    "displayName": "Fico di Amalfi",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "green"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "fig leaves",
+        "noteId": "fig-leaves"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "green fig",
+        "noteId": "green-fig"
+      },
+      {
+        "raw": "cedar leaf",
+        "noteId": "cedar"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "cedarwood",
+        "noteId": "cedar"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: fig leaves, bergamot; heart: green fig, cedar leaf; base: musk, cedarwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "narciso-rodriguez-for-him",
+    "brand": "Narciso Rodriguez",
+    "name": "For Him",
+    "displayName": "For Him",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "amberwood",
+        "noteId": "amberwood"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: musk; heart: musk, amberwood; base: musk, patchouli, vetiver",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "le-labo-musc-25",
+    "brand": "Le Labo",
+    "name": "Musc 25",
+    "displayName": "Musc 25",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "aldehydes",
+        "noteId": "aldehydes"
+      },
+      {
+        "raw": "lily of the valley",
+        "noteId": "lily-of-the-valley"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      },
+      {
+        "raw": "patchouli",
+        "noteId": "patchouli"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "ambergris",
+        "noteId": "ambergris"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: musk, aldehydes, lily of the valley; heart: rose, patchouli; base: cedar, vetiver, ambergris",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "serge-lutens-clair-de-musc",
+    "brand": "Serge Lutens",
+    "name": "Clair de Musc",
+    "displayName": "Clair de Musc",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "neroli",
+        "noteId": "neroli"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "violet",
+        "noteId": "violet"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot, neroli; heart: iris, musk; base: musk, violet",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "kiehls-musk",
+    "brand": "Kiehl's",
+    "name": "Musk",
+    "displayName": "Musk",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "cardamom",
+        "noteId": "cardamom"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot; heart: musk, cardamom; base: musk, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "bvlgari-black",
+    "brand": "Bvlgari",
+    "name": "Black",
+    "displayName": "Black",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "rubber accord",
+        "noteId": "rubber-accord"
+      },
+      {
+        "raw": "tea",
+        "noteId": "tea"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "iris",
+        "noteId": "iris"
+      },
+      {
+        "raw": "vanilla",
+        "noteId": "vanilla"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: rubber accord, tea; heart: iris, vanilla; base: musk, cedar, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "calvin-klein-eternity-for-men",
+    "brand": "Calvin Klein",
+    "name": "Eternity for Men",
+    "displayName": "Eternity for Men",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "mandarin",
+        "noteId": "mandarin"
+      },
+      {
+        "raw": "lavender",
+        "noteId": "lavender"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "geranium",
+        "noteId": "geranium"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: mandarin, lavender; heart: jasmine, geranium; base: musk, sandalwood, amber",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "jovan-musk-for-men",
+    "brand": "Jovan",
+    "name": "Musk for Men",
+    "displayName": "Musk for Men",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "citrus",
+        "noteId": "citrus"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "spices",
+        "noteId": "spices"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "woods",
+        "noteId": "woods"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: citrus; heart: musk, spices; base: musk, woods",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "the-body-shop-white-musk",
+    "brand": "The Body Shop",
+    "name": "White Musk",
+    "displayName": "White Musk",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "jasmine",
+        "noteId": "jasmine"
+      },
+      {
+        "raw": "ylang ylang",
+        "noteId": "ylang-ylang"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: musk, bergamot; heart: jasmine, ylang ylang; base: musk, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "montale-white-musk",
+    "brand": "Montale",
+    "name": "White Musk",
+    "displayName": "White Musk",
+    "concentration": "unspecified",
+    "releaseYear": null,
+    "genderMarketing": "unspecified",
+    "family": [
+      "musk"
+    ],
+    "accords": [],
+    "perfumers": [],
+    "topNotes": [
+      {
+        "raw": "bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "rose",
+        "noteId": "rose"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "musk",
+        "noteId": "musk"
+      },
+      {
+        "raw": "amber",
+        "noteId": "amber"
+      },
+      {
+        "raw": "sandalwood",
+        "noteId": "sandalwood"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "needsReview",
+    "confidence": 0.4,
+    "aliases": [],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "secondarySource",
+        "sourceName": "Legacy curated demo dataset (cross-checked against publicly published note pyramids by app maintainers, not independently verified per-field)",
+        "sourceURL": null,
+        "field": "notes",
+        "value": "top: bergamot; heart: musk, rose; base: musk, amber, sandalwood",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.4
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dior-sauvage-edt-2015",
+    "brand": "Dior",
+    "name": "Sauvage",
+    "displayName": "Sauvage Eau de Toilette",
+    "concentration": "eauDeToilette",
+    "releaseYear": 2015,
+    "genderMarketing": "masculine",
+    "family": [
+      "aromatic",
+      "amber"
+    ],
+    "accords": [
+      "citrus",
+      "aromatic",
+      "amber",
+      "warm-spicy"
+    ],
+    "perfumers": [
+      "Francois Demachy"
+    ],
+    "topNotes": [
+      {
+        "raw": "Calabrian bergamot",
+        "noteId": "bergamot"
+      },
+      {
+        "raw": "Pepper",
+        "noteId": "black-pepper"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "Sichuan pepper",
+        "noteId": "sichuan-pepper"
+      },
+      {
+        "raw": "Lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "Pink pepper",
+        "noteId": "pink-pepper"
+      },
+      {
+        "raw": "Vetiver",
+        "noteId": "vetiver"
+      },
+      {
+        "raw": "Patchouli",
+        "noteId": "patchouli"
+      },
+      {
+        "raw": "Geranium",
+        "noteId": "geranium"
+      },
+      {
+        "raw": "Elemi",
+        "noteId": "elemi"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "Ambroxan",
+        "noteId": "ambroxan"
+      },
+      {
+        "raw": "Cedar",
+        "noteId": "cedar"
+      },
+      {
+        "raw": "Labdanum",
+        "noteId": "labdanum"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "verified",
+    "confidence": 0.95,
+    "aliases": [
+      "Dior Sauvage",
+      "Sauvage",
+      "Sauvage EDT",
+      "Sauvage Eau de Toilette"
+    ],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "officialManufacturer",
+        "sourceName": "Dior official product page",
+        "sourceURL": "https://www.dior.com/en_us/beauty/products/sauvage-eau-de-toilette-Y0685240.html",
+        "field": "notes",
+        "value": "top: Calabrian bergamot, Pepper; heart: Sichuan pepper, Lavender, Pink pepper, Vetiver, Patchouli, Geranium, Elemi; base: Ambroxan, Cedar, Labdanum",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.95
+      },
+      {
+        "sourceType": "officialManufacturer",
+        "sourceName": "Dior official product page",
+        "sourceURL": "https://www.dior.com/en_us/beauty/products/sauvage-eau-de-toilette-Y0685240.html",
+        "field": "perfumers",
+        "value": "Francois Demachy",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.95
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  },
+  {
+    "id": "dior-sauvage-edp-2018",
+    "brand": "Dior",
+    "name": "Sauvage",
+    "displayName": "Sauvage Eau de Parfum",
+    "concentration": "eauDeParfum",
+    "releaseYear": 2018,
+    "genderMarketing": "masculine",
+    "family": [
+      "amber",
+      "aromatic"
+    ],
+    "accords": [
+      "amber",
+      "warm-spicy",
+      "citrus",
+      "sweet"
+    ],
+    "perfumers": [
+      "Francois Demachy"
+    ],
+    "topNotes": [
+      {
+        "raw": "Bergamot",
+        "noteId": "bergamot"
+      }
+    ],
+    "heartNotes": [
+      {
+        "raw": "Sichuan pepper",
+        "noteId": "sichuan-pepper"
+      },
+      {
+        "raw": "Lavender",
+        "noteId": "lavender"
+      },
+      {
+        "raw": "Star anise",
+        "noteId": "star-anise"
+      },
+      {
+        "raw": "Nutmeg",
+        "noteId": "nutmeg"
+      }
+    ],
+    "baseNotes": [
+      {
+        "raw": "Ambroxan",
+        "noteId": "ambroxan"
+      },
+      {
+        "raw": "Vanilla",
+        "noteId": "vanilla"
+      }
+    ],
+    "status": "active",
+    "verificationStatus": "verified",
+    "confidence": 0.95,
+    "aliases": [
+      "Dior Sauvage EDP",
+      "Sauvage Eau de Parfum",
+      "Sauvage EDP"
+    ],
+    "imageURL": null,
+    "sourceRecords": [
+      {
+        "sourceType": "officialManufacturer",
+        "sourceName": "Dior official product page",
+        "sourceURL": "https://www.dior.com/en_int/beauty/products/sauvage-eau-de-parfum-Y0785220.html",
+        "field": "notes",
+        "value": "top: Bergamot; heart: Sichuan pepper, Lavender, Star anise, Nutmeg; base: Ambroxan, Vanilla",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.95
+      },
+      {
+        "sourceType": "officialManufacturer",
+        "sourceName": "Dior official product page",
+        "sourceURL": "https://www.dior.com/en_int/beauty/products/sauvage-eau-de-parfum-Y0785220.html",
+        "field": "perfumers",
+        "value": "Francois Demachy",
+        "retrievedAt": "2026-08-14T00:00:00Z",
+        "confidence": 0.95
+      }
+    ],
+    "createdAt": "2026-08-14T00:00:00Z",
+    "updatedAt": "2026-08-14T00:00:00Z"
+  }
+]
