@@ -4,9 +4,12 @@ import { useMemo, useState } from "react";
 import { FlatList, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { AddFragranceSheet } from "@/components/AddFragranceSheet";
+import { FragranceArt } from "@/components/FragranceArt";
+import { IntensityDrop } from "@/components/IntensityDrop";
 import { RoundedCard } from "@/components/RoundedCard";
 import { theme } from "@/components/theme";
 import { fragranceById } from "@/core/database";
+import { intensityLevel } from "@/core/types";
 import type { Fragrance } from "@/core/types";
 import { useAppStore } from "@/store/useAppStore";
 
@@ -70,11 +73,12 @@ export default function CollectionScreen() {
                 onPress={() => router.push(`/fragrance/${item.id}`)}
               >
                 <RoundedCard padding={16} style={styles.squareCard}>
-                  <Ionicons name="water-outline" size={22} color={theme.accent} />
+                  <IntensityDrop level={intensityLevel(item.intensity)} />
                   <Text style={styles.cardName} numberOfLines={2}>
                     {item.name}
                   </Text>
                   <Text style={styles.cardBrand}>{item.brand}</Text>
+                  <FragranceArt family={item.family} />
                 </RoundedCard>
               </TouchableOpacity>
             ) : (

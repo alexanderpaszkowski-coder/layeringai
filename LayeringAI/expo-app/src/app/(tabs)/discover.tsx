@@ -3,10 +3,12 @@ import { router } from "expo-router";
 import { useMemo, useState } from "react";
 import { FlatList, ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { FragranceArt } from "@/components/FragranceArt";
+import { IntensityDrop } from "@/components/IntensityDrop";
 import { RoundedCard } from "@/components/RoundedCard";
 import { theme } from "@/components/theme";
 import { searchFragrances } from "@/core/database";
-import { FAMILY_DISPLAY_NAME, FRAGRANCE_FAMILIES } from "@/core/types";
+import { FAMILY_DISPLAY_NAME, FRAGRANCE_FAMILIES, intensityLevel } from "@/core/types";
 import type { FragranceFamily } from "@/core/types";
 
 export default function DiscoverScreen() {
@@ -62,11 +64,12 @@ export default function DiscoverScreen() {
             onPress={() => router.push(`/fragrance/${item.id}`)}
           >
             <RoundedCard padding={16} style={styles.squareCard}>
-              <Ionicons name="water-outline" size={22} color={theme.accent} />
+              <IntensityDrop level={intensityLevel(item.intensity)} />
               <Text style={styles.cardName} numberOfLines={2}>
                 {item.name}
               </Text>
               <Text style={styles.cardBrand}>{item.brand}</Text>
+              <FragranceArt family={item.family} />
             </RoundedCard>
           </TouchableOpacity>
         )}

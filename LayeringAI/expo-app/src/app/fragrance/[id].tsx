@@ -3,12 +3,13 @@ import { Stack, router, useLocalSearchParams } from "expo-router";
 import { useMemo } from "react";
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { CompatibilityBar } from "@/components/CompatibilityBar";
+import { IntensityDrop } from "@/components/IntensityDrop";
 import { PillBadge } from "@/components/PillBadge";
 import { RoundedCard } from "@/components/RoundedCard";
 import { theme } from "@/components/theme";
 import { allFragrances, fragranceById } from "@/core/database";
 import { layeringSuggestions } from "@/core/layeringEngine";
-import { FAMILY_DISPLAY_NAME } from "@/core/types";
+import { FAMILY_DISPLAY_NAME, INTENSITY_LABEL, intensityLevel } from "@/core/types";
 import type { LayeringSuggestion } from "@/core/types";
 import { useAppStore } from "@/store/useAppStore";
 
@@ -60,11 +61,12 @@ export default function FragranceDetailScreen() {
       <ScrollView style={styles.container} contentContainerStyle={styles.content}>
         <RoundedCard style={styles.headerCard}>
           <View style={styles.headerTop}>
-            <Ionicons name="water-outline" size={30} color={theme.accent} />
+            <IntensityDrop level={intensityLevel(fragrance.intensity)} size={30} />
             <PillBadge text={FAMILY_DISPLAY_NAME[fragrance.family]} />
           </View>
           <Text style={styles.name}>{fragrance.name}</Text>
           <Text style={styles.brand}>{fragrance.brand}</Text>
+          <Text style={styles.intensityLabel}>{INTENSITY_LABEL[intensityLevel(fragrance.intensity)]} intensity</Text>
         </RoundedCard>
 
         <RoundedCard style={styles.notesCard}>
@@ -107,7 +109,7 @@ function SuggestionCard({ suggestion }: { suggestion: LayeringSuggestion }) {
     >
       <RoundedCard padding={16} style={styles.suggestionCard}>
         <View style={styles.suggestionTop}>
-          <Ionicons name="water-outline" size={20} color={theme.accent} />
+          <IntensityDrop level={intensityLevel(suggestion.fragrance.intensity)} size={20} />
           {suggestion.expertApproved ? <PillBadge text="Expert" icon="checkmark-done-outline" /> : null}
         </View>
         <Text style={styles.suggestionName} numberOfLines={2}>
@@ -157,6 +159,10 @@ const styles = StyleSheet.create({
   },
   brand: {
     fontSize: 14,
+    color: theme.textSecondary,
+  },
+  intensityLabel: {
+    fontSize: 12,
     color: theme.textSecondary,
   },
   notesCard: {

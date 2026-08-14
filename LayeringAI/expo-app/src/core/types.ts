@@ -79,3 +79,22 @@ export function fragranceDisplayTitle(fragrance: Fragrance): string {
 export function allNotes(fragrance: Fragrance): string[] {
   return [...fragrance.topNotes, ...fragrance.midNotes, ...fragrance.baseNotes];
 }
+
+/**
+ * Fragrances are rated on a 1-5 intensity scale in the dataset. For display
+ * (and for layering guidance, since stronger scents should usually anchor a
+ * pairing rather than compete with it) that collapses to three simple tiers.
+ */
+export type IntensityLevel = 1 | 2 | 3;
+
+export function intensityLevel(intensity: number): IntensityLevel {
+  if (intensity <= 2) return 1;
+  if (intensity === 3) return 2;
+  return 3;
+}
+
+export const INTENSITY_LABEL: Record<IntensityLevel, string> = {
+  1: "Light",
+  2: "Moderate",
+  3: "Strong",
+};
