@@ -2,7 +2,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useMemo, useState } from "react";
 import { FlatList, Modal, Platform, StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { searchFragrances } from "@/core/database";
+import { searchFragrances } from "@/core/catalog/fragranceRepository";
 import type { Fragrance } from "@/core/types";
 import { theme } from "./theme";
 

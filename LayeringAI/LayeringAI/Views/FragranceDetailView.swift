@@ -10,7 +10,7 @@ struct FragranceDetailView: View {
     @Environment(\.modelContext) private var modelContext
     @Query private var owned: [OwnedFragrance]
 
-    private let database = FragranceDatabase.shared
+    private let database: FragranceRepository = LocalFragranceRepository.shared
     private let engine = LayeringEngine()
 
     private var isOwned: Bool {

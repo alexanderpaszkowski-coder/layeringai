@@ -14,7 +14,7 @@ struct ScanView: View {
     @State private var path: [Fragrance] = []
 
     private let matcher = FuzzyMatcher()
-    private let database = FragranceDatabase.shared
+    private let database: FragranceRepository = LocalFragranceRepository.shared
 
     var body: some View {
         NavigationStack(path: $path) {

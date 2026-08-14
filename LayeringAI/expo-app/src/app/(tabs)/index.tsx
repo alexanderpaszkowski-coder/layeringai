@@ -7,7 +7,7 @@ import { CompatibilityBar } from "@/components/CompatibilityBar";
 import { PillBadge } from "@/components/PillBadge";
 import { RoundedCard } from "@/components/RoundedCard";
 import { theme } from "@/components/theme";
-import { allFragrances, fragranceById } from "@/core/database";
+import { allFragrances, fragranceById } from "@/core/catalog/fragranceRepository";
 import { layeringSuggestions } from "@/core/layeringEngine";
 import { fragranceDisplayTitle } from "@/core/types";
 import { useAppStore } from "@/store/useAppStore";

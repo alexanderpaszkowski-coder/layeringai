@@ -11,7 +11,7 @@ struct CollectionView: View {
     @Query(sort: \OwnedFragrance.dateAdded, order: .reverse) private var owned: [OwnedFragrance]
     @State private var isPresentingAddSheet = false
 
-    private let database = FragranceDatabase.shared
+    private let database: FragranceRepository = LocalFragranceRepository.shared
     private let columns = [GridItem(.flexible(), spacing: 16), GridItem(.flexible(), spacing: 16)]
 
     private var ownedFragrances: [Fragrance] {

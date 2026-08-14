@@ -6,7 +6,7 @@ import { CompatibilityBar } from "@/components/CompatibilityBar";
 import { PillBadge } from "@/components/PillBadge";
 import { RoundedCard } from "@/components/RoundedCard";
 import { theme } from "@/components/theme";
-import { allFragrances, fragranceById } from "@/core/database";
+import { allFragrances, fragranceById } from "@/core/catalog/fragranceRepository";
 import { layeringSuggestions } from "@/core/layeringEngine";
 import { FAMILY_DISPLAY_NAME } from "@/core/types";
 import type { LayeringSuggestion } from "@/core/types";
