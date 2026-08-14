@@ -17,12 +17,17 @@ let package = Package(
         .target(
             name: "LayeringCore",
             resources: [
-                .process("fragrances.json")
+                .process("fragrances.json"),
+                .process("catalog.json"),
+                .process("notes-taxonomy.json"),
             ]
         ),
         .testTarget(
             name: "LayeringCoreTests",
-            dependencies: ["LayeringCore"]
+            dependencies: ["LayeringCore"],
+            resources: [
+                .process("Fixtures")
+            ]
         ),
     ]
 )
