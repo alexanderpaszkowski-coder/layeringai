@@ -26,8 +26,11 @@ That's it. No build step, no Xcode, no simulator.
 ## What is here
 
 - **`src/core/`**: a TypeScript port of the native app's `LayeringCore`
-  package: the fragrance data model, the same 90-entry curated dataset
-  (`fragrances.json`), the rule-based layering compatibility engine, and the
+  package: the canonical fragrance catalog (`src/core/catalog/`, mirroring
+  `CanonicalFragrance`/`NoteReference`/`SourceRecord`/note+accord taxonomy
+  from the Swift side, generated from the same
+  `Core/Scripts/migrate_to_catalog.py` script so `catalog.json` can't drift
+  between platforms), the rule-based layering compatibility engine, and the
   fuzzy text matcher. Covered by its own test suite (`npm test`, via
   Vitest), independent of React Native.
 - **`src/components/`**: the design system (`RoundedCard`, `PillBadge`,
@@ -69,9 +72,12 @@ experience.
   and rationale text are a line-for-line port of the native
   `LayeringEngine`, including the same three seeded `expertApproved` demo
   pairs.
-- The fragrance dataset is the exact same `fragrances.json` used by the
-  native app: 90 curated, approximate entries across 10 scent families,
-  not an official or verified reference from any fragrance house.
+- The fragrance catalog is the exact same `catalog.json` used by the native
+  app: 92 fragrance variants, most carried over from the original 90-entry
+  curated demo dataset (marked `needsReview`, approximate, not an official
+  reference), plus a handful of `verified` fixtures sourced from official
+  brand pages / strong multi-source consensus (see the root README's
+  "The fragrance catalog" section for details).
 - No em dashes anywhere in the app's copy.
 
 ## Scripts
@@ -86,9 +92,12 @@ npm test            # Vitest suite for the core data model / engine / matcher
 ## Verification done in this (Linux, no iOS device) environment
 
 - `npm run typecheck`: no TypeScript errors.
-- `npm test`: 12/12 Vitest tests pass for the ported layering engine, family
-  compatibility table, and fuzzy matcher (including a noisy-OCR-text case
-  and a check that no rationale ever contains an em dash).
+- `npm test`: 43/43 Vitest tests pass, covering the ported layering engine,
+  family compatibility table, fuzzy matcher (including a noisy-OCR-text case
+  and a check that no rationale ever contains an em dash), and the canonical
+  catalog layer (note/accord taxonomy normalization, source authority
+  resolution, verification-state safety, catalog integrity, and Swift/TS
+  layering-score parity fixtures).
 - `npx expo export --platform ios`: Metro successfully bundled the entire
   app (1209 modules, no errors), which exercises every screen's imports and
   JSX and is a strong signal the app will run in Expo Go.
