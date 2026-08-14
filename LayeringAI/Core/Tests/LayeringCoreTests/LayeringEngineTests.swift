@@ -76,7 +76,7 @@ final class LayeringEngineTests: XCTestCase {
     }
 
     func testExpertApprovedSeedPairIsFlagged() {
-        let database = FragranceDatabase.shared
+        let database = LocalFragranceRepository.shared
         guard
             let eauSauvage = database.fragrance(withId: "dior-eau-sauvage"),
             let oudWood = database.fragrance(withId: "tom-ford-oud-wood")

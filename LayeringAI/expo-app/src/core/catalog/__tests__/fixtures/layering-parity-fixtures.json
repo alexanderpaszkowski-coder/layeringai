@@ -1,0 +1,27 @@
+[
+  {
+    "baseId": "dior-sauvage-edt-2015",
+    "candidateId": "dior-sauvage-edp-2018",
+    "expectedScore": 57,
+    "rationaleContains": [
+      "ambroxan",
+      "base note"
+    ]
+  },
+  {
+    "baseId": "acqua-di-parma-colonia",
+    "candidateId": "azzaro-pour-homme",
+    "expectedScore": 59,
+    "rationaleContains": [
+      "Both feature"
+    ]
+  },
+  {
+    "baseId": "chanel-bleu-de-chanel-edt",
+    "candidateId": "dior-sauvage-edt-2015",
+    "expectedScore": 65,
+    "rationaleContains": [
+      "base note"
+    ]
+  }
+]

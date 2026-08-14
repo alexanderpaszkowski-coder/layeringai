@@ -9,7 +9,7 @@ struct AddFragranceView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var query = ""
 
-    private let database = FragranceDatabase.shared
+    private let database: FragranceRepository = LocalFragranceRepository.shared
 
     private var results: [Fragrance] {
         database.search(query)

@@ -6,7 +6,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { AddFragranceSheet } from "@/components/AddFragranceSheet";
 import { RoundedCard } from "@/components/RoundedCard";
 import { theme } from "@/components/theme";
-import { fragranceById } from "@/core/database";
+import { fragranceById } from "@/core/catalog/fragranceRepository";
 import type { Fragrance } from "@/core/types";
 import { useAppStore } from "@/store/useAppStore";
 

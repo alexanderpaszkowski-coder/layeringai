@@ -21,17 +21,25 @@ TypeScript port of it, tested with Vitest instead of `swift test`).
 
 - **`LayeringAI/`**: the SwiftUI app (iOS 17+, SwiftData for local storage).
 - **`Core/`**: `LayeringCore`, a small, dependency-free Swift package with the
-  fragrance data model, the layering compatibility engine, and the fuzzy text
-  matcher used by the scan flow. It has its own unit tests and builds
-  independently of UIKit/SwiftUI, so it can be developed and tested even
-  outside Xcode.
+  fragrance data model, the canonical catalog (see below), the layering
+  compatibility engine, and the fuzzy text matcher used by the scan flow. It
+  has its own unit tests and builds independently of UIKit/SwiftUI, so it can
+  be developed and tested even outside Xcode.
 - **`expo-app/`**: the Expo/React Native port, runnable in Expo Go. See its
   own README for setup and the differences in how its scan flow works.
 - **`Scripts/generate_xcodeproj.py`**: regenerates
   `LayeringAI.xcodeproj/project.pbxproj` from a simple file list. Re-run this
   after adding or removing Swift files under `LayeringAI/`.
-- **`Core/Scripts/generate_fragrances.py`**: regenerates
-  `Core/Sources/LayeringCore/fragrances.json`, the bundled fragrance dataset.
+- **`Core/Scripts/generate_fragrances.py`**: regenerates the legacy demo
+  dataset (`fragrances.json`), which is no longer loaded by the app directly
+  but remains the seed input for the migration script below.
+- **`Core/Scripts/migrate_to_catalog.py`**: the source of truth for the
+  bundled canonical catalog. Converts the legacy dataset into the
+  `CanonicalFragrance` schema, overlays a handful of hand-verified fixture
+  records, and writes identical `catalog.json` / `notes-taxonomy.json` /
+  test fixtures into both the Swift package and the Expo app so neither
+  platform's copy can drift from the other. Re-run after editing the
+  verified fixtures or the note alias table inside the script.
 
 ## Opening the app
 
@@ -80,13 +88,46 @@ any two fragrances using:
   (a shared base note, a well-known family pairing, or a more general
   contrast), and an `expertApproved` flag for the few seeded demo pairs.
 
-## The fragrance dataset
+## The fragrance catalog
 
-`Core/Sources/LayeringCore/fragrances.json` bundles 90 well-known colognes
-and perfumes across the ten scent families. The notes and family assigned to
-each entry are a curated approximation, compiled for demonstration purposes.
-They are not sourced from or verified against any fragrance house and should
-not be treated as an authoritative reference for any specific product.
+`Core/Sources/LayeringCore/catalog.json` is the bundled canonical catalog
+(92 fragrance **variants** as of this writing), loaded through
+`LocalFragranceRepository` (conforming to the `FragranceRepository`
+protocol that views depend on). Each record is a `CanonicalFragrance`:
+brand, name, concentration, release year, scent families, accords,
+perfumers, top/heart/base notes (each preserving the source's wording
+alongside a normalized note id via `NoteTaxonomy`), aliases, and a
+`verificationStatus` (`verified`, `highConfidence`, `discovered`, or
+`needsReview`) backed by explicit `SourceRecord` provenance.
+
+Most of the catalog is migrated, not hand-verified: the original 90-entry
+demo dataset (`fragrances.json`, cross-checked against public note pyramids
+but not sourced from any fragrance house) is carried over with
+`verificationStatus: needsReview`. A small set of fixtures — **Acqua di
+Parma Colonia, Azzaro Pour Homme, Bleu de Chanel EDT, Dior Sauvage EDT, and
+Dior Sauvage EDP** — are `verified` against official brand pages and/or
+strong multi-source consensus, and demonstrate true fragrance-variant
+separation (Sauvage EDT and EDP are distinct records with distinct note
+pyramids, not one collapsed "Sauvage" entry). See
+`Core/Scripts/migrate_to_catalog.py` for exact sources and the full
+migration logic.
+
+Fragrance ids are also the persistence key user collections reference
+(`OwnedFragrance.fragranceId` / the Expo store's `ownedFragranceIds`), so
+every legacy id was preserved exactly during migration; only genuinely new
+records (the two Sauvage variants) got new, year-suffixed ids.
+
+`LayeringEngine`/`FuzzyMatcher`/the current views still operate on the
+original `Fragrance` shape (single family, flat note arrays) — it is now a
+derived, legacy-compatible adapter over `CanonicalFragrance`
+(`LocalFragranceRepository.legacyFragrance(from:)`), not a source of truth,
+kept so the existing engine/UI didn't need to change in this pass. A future
+engine upgrade is expected to consume `CanonicalFragrance` directly.
+
+This phase does not yet include a remote/backend catalog or an unknown-
+fragrance discovery pipeline; `FragranceRepository` is deliberately factored
+so those can be added later (a `RemoteFragranceCatalogClient` plus a
+composite local → remote → discovery lookup) without changing call sites.
 
 ## Known limitations of this build
 
@@ -94,9 +135,10 @@ This project was built in a Linux-only cloud environment with no Xcode or
 iOS Simulator available, so a few things could not be verified directly here
 and are worth a final pass in Xcode on a Mac:
 
-- The `LayeringCore` package (data model, layering engine, fuzzy matcher) was
-  built and unit tested with the open source Swift toolchain for Linux.
-  `swift test` passes all 12 tests in `Core/Tests`.
+- The `LayeringCore` package (canonical catalog, provenance/taxonomy models,
+  layering engine, fuzzy matcher) was built and unit tested with the open
+  source Swift toolchain for Linux (installed via `swiftly` in this
+  environment). `swift test` passes all 45 tests in `Core/Tests`.
 - The SwiftUI, SwiftData, AVFoundation, and Vision code in `LayeringAI/`
   could only be checked with a syntax-only parse pass (`swiftc -parse`),
   since those frameworks are Apple-platform only. A full build in Xcode is
@@ -115,8 +157,12 @@ and are worth a final pass in Xcode on a Mac:
 # After adding/removing Swift files under LayeringAI/
 python3 Scripts/generate_xcodeproj.py
 
-# After editing the curated fragrance list
+# After editing the curated fragrance list (feeds the migration script below)
 python3 Core/Scripts/generate_fragrances.py
+
+# After editing the verified fixtures or note alias table -- regenerates
+# catalog.json / notes-taxonomy.json / test fixtures for BOTH platforms
+python3 Core/Scripts/migrate_to_catalog.py
 ```
 
 ## Running the Core package tests

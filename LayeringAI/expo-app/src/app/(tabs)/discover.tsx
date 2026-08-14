@@ -5,7 +5,7 @@ import { FlatList, ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, Vi
 import { SafeAreaView } from "react-native-safe-area-context";
 import { RoundedCard } from "@/components/RoundedCard";
 import { theme } from "@/components/theme";
-import { searchFragrances } from "@/core/database";
+import { searchFragrances } from "@/core/catalog/fragranceRepository";
 import { FAMILY_DISPLAY_NAME, FRAGRANCE_FAMILIES } from "@/core/types";
 import type { FragranceFamily } from "@/core/types";
 

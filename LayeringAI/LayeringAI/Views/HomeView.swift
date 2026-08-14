@@ -8,7 +8,7 @@ struct HomeView: View {
     @Binding var isPresentingScan: Bool
     @Query(sort: \OwnedFragrance.dateAdded, order: .reverse) private var owned: [OwnedFragrance]
 
-    private let database = FragranceDatabase.shared
+    private let database: FragranceRepository = LocalFragranceRepository.shared
     private let engine = LayeringEngine()
 
     private var ownedFragrances: [Fragrance] {

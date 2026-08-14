@@ -46,11 +46,15 @@ public enum FragranceFamily: String, Codable, CaseIterable, Sendable, Hashable {
     }
 }
 
-/// A single fragrance entry from the curated, on-device database.
+/// The scoring/UI-facing fragrance shape consumed by `LayeringEngine`,
+/// `FuzzyMatcher`, and the current views.
 ///
-/// Note data is an approximate, curated summary compiled for demonstration
-/// purposes, intended to power layering suggestions rather than to serve as
-/// an authoritative record of any specific product's official composition.
+/// This is now a **derived, legacy-compatible adapter** over the real
+/// source of truth, `CanonicalFragrance` (see `Catalog/CanonicalFragrance.swift`
+/// and `FragranceRepository`), not a source of truth itself. It exists so
+/// the existing engine/UI keep compiling unchanged while the catalog
+/// architecture evolves underneath; a future engine upgrade is expected to
+/// consume `CanonicalFragrance` directly and retire this type.
 public struct Fragrance: Codable, Identifiable, Hashable, Sendable {
     public let id: String
     public let name: String

@@ -7,7 +7,7 @@ struct DiscoverView: View {
     @State private var query = ""
     @State private var selectedFamily: FragranceFamily?
 
-    private let database = FragranceDatabase.shared
+    private let database: FragranceRepository = LocalFragranceRepository.shared
     private let columns = [GridItem(.flexible(), spacing: 16), GridItem(.flexible(), spacing: 16)]
 
     private var results: [Fragrance] {
