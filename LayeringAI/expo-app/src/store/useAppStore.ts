@@ -1,6 +1,20 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { Platform } from "react-native";
 import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
+
+const noopStorage = {
+  getItem: async () => null,
+  setItem: async () => {},
+  removeItem: async () => {},
+};
+
+const getStorage = () => {
+  if (Platform.OS === "web" && typeof window === "undefined") {
+    return noopStorage;
+  }
+  return AsyncStorage;
+};
 
 interface AppState {
   hasCompletedOnboarding: boolean;
@@ -39,8 +53,9 @@ export const useAppStore = create<AppState>()(
     }),
     {
       name: "layeringai-store",
-      storage: createJSONStorage(() => AsyncStorage),
+      storage: createJSONStorage(getStorage),
       onRehydrateStorage: () => () => {
+        if (Platform.OS === "web" && typeof window === "undefined") return;
         useAppStore.setState({ hasHydrated: true });
       },
       partialize: (state) => ({
